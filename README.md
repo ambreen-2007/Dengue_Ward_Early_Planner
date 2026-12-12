@@ -69,3 +69,5 @@ src/         all Python scripts
 ## Limitations
 - Data is simulated, so results show the method, not real-world accuracy
 - Beds rule (30%) is an assumption
+
+**Live app:** https://dengue-ward-planner.streamlit.app
